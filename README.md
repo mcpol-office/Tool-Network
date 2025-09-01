@@ -18,9 +18,10 @@
 
 **推荐方式：**
 - 宝塔面板用户可用"URL链接下载"功能一键下载源码
-- 国内服务器建议使用：
+- 国内服务器建议使用
+- （注意https://github.yeqing.net镜像源已跑路）：
   ```bash
-  git clone https://github.yeqing.net/github.com/mcpol-office/Tool-Network
+  git clone https://ghfast.top/github.com/mcpol-office/Tool-Network
   ```
 - 国外（包括香港、澳门、台湾）服务器建议使用：
   ```bash
@@ -89,4 +90,5 @@ php/
 
 - 请及时修改默认管理员密码
 - 定期备份数据库和配置文件
+
 - 确保服务器环境安全 
